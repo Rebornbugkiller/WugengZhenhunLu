@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="rim" x1=".1" y1="0" x2=".76" y2="1">
+      <stop stop-color="#fff0ba"/><stop offset=".34" stop-color="#c37a35"/><stop offset=".67" stop-color="#f6b660"/><stop offset="1" stop-color="#763016"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".24" y1="0" x2=".73" y2="1">
+      <stop stop-color="#ffc167"/><stop offset=".37" stop-color="#fff5bd"/><stop offset=".66" stop-color="#ffd384"/><stop offset="1" stop-color="#dd8037"/>
+    </linearGradient>
+    <radialGradient id="lacquer" cx=".45" cy=".32" r=".77">
+      <stop stop-color="#e05222"/><stop offset=".55" stop-color="#a01d0e"/><stop offset=".82" stop-color="#530d09"/><stop offset="1" stop-color="#230707"/>
+    </radialGradient>
+    <path id="square" d="M512 62C748 62 845 61 909 145S962 333 962 512 971 806 909 879 750 962 512 962 196 960 130 891 62 727 62 512 54 219 121 134 284 62 512 62Z"/>
+    <path id="corner" d="M161 269V161H269 M184 246V184H246 M208 232V208H232"/>
+    <path id="yang" d="M-71 0H71"/>
+    <path id="yin" d="M-71 0H-13M13 0H71"/>
+    <g id="sigil">
+      <path d="M507 209 545 283 510 323 469 280Z"/>
+      <path d="M308 313 424 356 566 330 693 302 679 357 539 388 546 429 640 401 629 453 549 478 554 515 717 459 701 534 629 570 606 557 647 527 556 564 573 665 534 761 487 822 501 713 497 590 363 644 317 600 496 537 491 495 401 525 374 475 488 444 487 400 374 423Z"/>
+      <path d="M352 558 287 506 309 473 392 544Z"/>
+      <path d="M416 644 466 622 452 688 349 772 401 690Z M581 614 668 653 699 744 616 677Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#square" fill="#230905" transform="translate(0 13)"/>
+  <use xlink:href="#square" fill="url(#lacquer)" stroke="#290906" stroke-width="8"/>
+  <g fill="none" stroke="url(#rim)" stroke-width="8">
+    <rect x="90" y="90" width="844" height="844" rx="177"/>
+    <rect x="107" y="107" width="810" height="810" rx="159" stroke-width="3"/>
+    <use xlink:href="#corner"/><use xlink:href="#corner" transform="rotate(90 512 512)"/>
+    <use xlink:href="#corner" transform="rotate(180 512 512)"/><use xlink:href="#corner" transform="rotate(270 512 512)"/>
+    <circle cx="512" cy="512" r="370" stroke-width="4"/>
+    <circle cx="512" cy="512" r="292" stroke-width="4"/>
+    <circle cx="512" cy="512" r="280" stroke-width="2"/>
+  </g>
+  <g stroke="#fdb961" stroke-width="12" fill="none" opacity=".89" transform="translate(512 512)">
+    <g transform="translate(0 -352)"><use xlink:href="#yang"/><use xlink:href="#yang" y="20"/><use xlink:href="#yang" y="40"/></g>
+    <g transform="rotate(45) translate(0 -352)"><use xlink:href="#yin"/><use xlink:href="#yang" y="20"/><use xlink:href="#yang" y="40"/></g>
+    <g transform="rotate(90) translate(0 -352)"><use xlink:href="#yang"/><use xlink:href="#yin" y="20"/><use xlink:href="#yang" y="40"/></g>
+    <g transform="rotate(135) translate(0 -352)"><use xlink:href="#yin"/><use xlink:href="#yin" y="20"/><use xlink:href="#yang" y="40"/></g>
+    <g transform="rotate(180) translate(0 -352)"><use xlink:href="#yin"/><use xlink:href="#yin" y="20"/><use xlink:href="#yin" y="40"/></g>
+    <g transform="rotate(225) translate(0 -352)"><use xlink:href="#yang"/><use xlink:href="#yin" y="20"/><use xlink:href="#yin" y="40"/></g>
+    <g transform="rotate(270) translate(0 -352)"><use xlink:href="#yin"/><use xlink:href="#yang" y="20"/><use xlink:href="#yin" y="40"/></g>
+    <g transform="rotate(315) translate(0 -352)"><use xlink:href="#yang"/><use xlink:href="#yang" y="20"/><use xlink:href="#yin" y="40"/></g>
+  </g>
+  <use xlink:href="#sigil" fill="#610f07" stroke="#610f07" stroke-width="18" transform="translate(0 10)"/>
+  <use xlink:href="#sigil" fill="url(#gold)"/>
+</svg>

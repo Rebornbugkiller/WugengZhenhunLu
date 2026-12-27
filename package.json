@@ -1,0 +1,34 @@
+{
+  "name": "wugeng-zhenhun-lu",
+  "private": true,
+  "version": "1.1.3",
+  "type": "module",
+  "description": "《五更镇魂录》暗黑国风志怪生存游戏",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "desktop:build": "npm run typecheck && node desktop/build.mjs",
+    "desktop:smoke": "node desktop/smoke.mjs",
+    "desktop:dev": "npm run build && electron .",
+    "desktop:test": "node --test desktop/protocol-check.cjs"
+  },
+  "dependencies": {
+    "pixi.js": "^8.6.6"
+  },
+  "devDependencies": {
+    "@electron/asar": "4.3.4",
+    "@resvg/resvg-js": "2.6.2",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "playwright-core": "1.66.1",
+    "resedit": "3.1.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  },
+  "main": "desktop/main.cjs",
+  "productName": "五更镇魂录"
+}

@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#192329"/>
+      <stop offset="55%" stop-color="#0d1419"/>
+      <stop offset="100%" stop-color="#070b0e"/>
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5c96e" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#b85a2a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070b0e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0ba"/>
+      <stop offset="45%" stop-color="#d89b48"/>
+      <stop offset="100%" stop-color="#8b4f21"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#152026" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0c1216" stop-opacity="0.98"/>
+    </linearGradient>
+    <radialGradient id="orbWood" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9cf7ab"/>
+      <stop offset="50%" stop-color="#35a84b"/>
+      <stop offset="100%" stop-color="#143c21"/>
+    </radialGradient>
+    <radialGradient id="orbFire" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffb09f"/>
+      <stop offset="50%" stop-color="#e8432e"/>
+      <stop offset="100%" stop-color="#4e120c"/>
+    </radialGradient>
+    <radialGradient id="orbEarth" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f7d59c"/>
+      <stop offset="50%" stop-color="#c48335"/>
+      <stop offset="100%" stop-color="#472b0f"/>
+    </radialGradient>
+    <radialGradient id="orbMetal" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff6c4"/>
+      <stop offset="50%" stop-color="#dfb547"/>
+      <stop offset="100%" stop-color="#4d3a10"/>
+    </radialGradient>
+    <radialGradient id="orbWater" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#a8deff"/>
+      <stop offset="50%" stop-color="#2e8fe0"/>
+      <stop offset="100%" stop-color="#0e2c4a"/>
+    </radialGradient>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#e6b462"/>
+    </marker>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer lacquer canvas -->
+  <rect x="0" y="0" width="1200" height="680" rx="18" fill="url(#bgGlow)"/>
+  <rect x="14" y="14" width="1172" height="652" rx="12" fill="none" stroke="url(#goldStroke)" stroke-width="1.5" opacity="0.65"/>
+  <rect x="22" y="22" width="1156" height="636" rx="8" fill="none" stroke="#d89b48" stroke-width="0.6" opacity="0.3"/>
+
+  <!-- Corner ornaments -->
+  <g stroke="#e6b462" stroke-width="2" fill="none" opacity="0.75">
+    <path d="M22 52 V22 H52"/>
+    <path d="M1148 22 H1178 V52"/>
+    <path d="M22 628 V658 H52"/>
+    <path d="M1148 658 H1178 V628"/>
+  </g>
+
+  <!-- Header -->
+  <text x="600" y="64" text-anchor="middle" fill="#f3dfb6" font-family="'Noto Serif SC', 'Songti SC', 'STSong', serif" font-size="28" font-weight="700" letter-spacing="8">五行相生 · 专精流派阵图</text>
+  <text x="600" y="92" text-anchor="middle" fill="#9eb0b5" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" letter-spacing="3">相邻两行成「相生」 · 五行齐聚成「五气朝元」 · 单行满三件成「五行专精」</text>
+  <line x1="330" y1="108" x2="870" y2="108" stroke="url(#goldStroke)" stroke-width="1" opacity="0.45"/>
+
+  <!-- Left panel: Generating Cycle Pentagon Diagram (centered at cx=360, cy=388) -->
+  <circle cx="360" cy="388" r="245" fill="url(#centerGlow)"/>
+  <!-- Concentric ritual rings -->
+  <circle cx="360" cy="388" r="218" fill="none" stroke="#d89b48" stroke-width="1" stroke-dasharray="4 6" opacity="0.35"/>
+  <circle cx="360" cy="388" r="176" fill="none" stroke="url(#goldStroke)" stroke-width="1.4" opacity="0.5"/>
+  <circle cx="360" cy="388" r="102" fill="none" stroke="#d89b48" stroke-width="0.9" opacity="0.32"/>
+
+  <!-- Pentagon nodes at r=176 from (360,388):
+       Wood  (-90 deg): (360, 212)
+       Fire  (-18 deg): (527, 334)
+       Earth (+54 deg): (463, 530)
+       Metal (+126 deg): (257, 530)
+       Water (+198 deg): (193, 334)
+  -->
+
+  <!-- Subtle inner pentagram lines -->
+  <polygon points="360,212 463,530 193,334 527,334 257,530" fill="none" stroke="#d89b48" stroke-width="0.8" opacity="0.18"/>
+
+  <!-- Generating cycle curved arcs with arrows -->
+  <g fill="none" stroke="#e6b462" stroke-width="2.2" marker-end="url(#arrowGold)" opacity="0.88">
+    <!-- Wood -> Fire -->
+    <path d="M 404 221 A 178 178 0 0 1 515 292"/>
+    <!-- Fire -> Earth -->
+    <path d="M 526 380 A 178 178 0 0 1 495 494"/>
+    <!-- Earth -> Metal -->
+    <path d="M 422 544 A 178 178 0 0 1 298 544"/>
+    <!-- Metal -> Water -->
+    <path d="M 225 494 A 178 178 0 0 1 194 380"/>
+    <!-- Water -> Wood -->
+    <path d="M 205 292 A 178 178 0 0 1 316 221"/>
+  </g>
+
+  <!-- Center Taiji & Five Elements Core -->
+  <g transform="translate(360 388)">
+    <circle r="56" fill="#0d151a" stroke="url(#goldStroke)" stroke-width="2"/>
+    <circle r="48" fill="none" stroke="#e6b462" stroke-width="0.8" opacity="0.45"/>
+    <!-- Subtle Taiji mark behind text -->
+    <path d="M 0 -42 A 42 42 0 0 1 0 42 A 21 21 0 0 1 0 0 A 21 21 0 0 0 0 -42 Z" fill="#f0d068" opacity="0.12"/>
+    <circle cx="0" cy="-21" r="5" fill="#f0d068" opacity="0.22"/>
+    <circle cx="0" cy="21" r="5" fill="#0d151a" stroke="#f0d068" stroke-opacity="0.25" stroke-width="1"/>
+    <text y="-6" text-anchor="middle" fill="#ffe7a8" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="18" font-weight="700" letter-spacing="2">五气朝元</text>
+    <text y="15" text-anchor="middle" fill="#d8b67b" font-family="'PingFang SC', sans-serif" font-size="11">伤害 +32%</text>
+    <text y="31" text-anchor="middle" fill="#9fb2b8" font-family="'PingFang SC', sans-serif" font-size="10">每8秒太极震波</text>
+  </g>
+
+  <!-- Synergy arc labels -->
+  <g font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <!-- Wood -> Fire -->
+    <rect x="442" y="218" width="96" height="36" rx="6" fill="#121c21" stroke="#ff7a5c" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="490" y="234" fill="#ffb096" font-size="12" font-weight="700">薪火相传</text>
+    <text x="490" y="248" fill="#9eb0b5" font-size="10">范围+20% · 灼烧</text>
+
+    <!-- Fire -> Earth -->
+    <rect x="495" y="422" width="96" height="36" rx="6" fill="#121c21" stroke="#d49b54" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="543" y="438" fill="#f0c784" font-size="12" font-weight="700">阳炎镇煞</text>
+    <text x="543" y="452" fill="#9eb0b5" font-size="10">甲+3 · 击退+30%</text>
+
+    <!-- Earth -> Metal -->
+    <rect x="312" y="566" width="96" height="36" rx="6" fill="#121c21" stroke="#f0d068" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="360" y="582" fill="#ffe896" font-size="12" font-weight="700">金石穿云</text>
+    <text x="360" y="596" fill="#9eb0b5" font-size="10">穿透+2 · 暴击+14%</text>
+
+    <!-- Metal -> Water -->
+    <rect x="128" y="422" width="96" height="36" rx="6" fill="#121c21" stroke="#4ab3ff" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="176" y="438" fill="#9cd4ff" font-size="12" font-weight="700">寒铁流霜</text>
+    <text x="176" y="452" fill="#9eb0b5" font-size="10">冷却-12% · 减速</text>
+
+    <!-- Water -> Wood -->
+    <rect x="182" y="218" width="96" height="36" rx="6" fill="#121c21" stroke="#54d169" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="230" y="234" fill="#9cf7ab" font-size="12" font-weight="700">灵泉滋荣</text>
+    <text x="230" y="248" fill="#9eb0b5" font-size="10">拾魂+35% · 回血</text>
+  </g>
+
+  <!-- 5 Element Orbs -->
+  <!-- Wood -->
+  <g transform="translate(360 212)" filter="url(#softGlow)">
+    <circle r="36" fill="url(#orbWood)" stroke="#9cf7ab" stroke-width="2"/>
+    <text y="8" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="26" font-weight="700">木</text>
+  </g>
+  <!-- Fire -->
+  <g transform="translate(527 334)" filter="url(#softGlow)">
+    <circle r="36" fill="url(#orbFire)" stroke="#ffb09f" stroke-width="2"/>
+    <text y="8" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="26" font-weight="700">火</text>
+  </g>
+  <!-- Earth -->
+  <g transform="translate(463 530)" filter="url(#softGlow)">
+    <circle r="36" fill="url(#orbEarth)" stroke="#f7d59c" stroke-width="2"/>
+    <text y="8" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="26" font-weight="700">土</text>
+  </g>
+  <!-- Metal -->
+  <g transform="translate(257 530)" filter="url(#softGlow)">
+    <circle r="36" fill="url(#orbMetal)" stroke="#fff6c4" stroke-width="2"/>
+    <text y="8" text-anchor="middle" fill="#1d1404" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="26" font-weight="700">金</text>
+  </g>
+  <!-- Water -->
+  <g transform="translate(193 334)" filter="url(#softGlow)">
+    <circle r="36" fill="url(#orbWater)" stroke="#a8deff" stroke-width="2"/>
+    <text y="8" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="26" font-weight="700">水</text>
+  </g>
+
+  <!-- Vertical separator -->
+  <line x1="652" y1="145" x2="652" y2="625" stroke="url(#goldStroke)" stroke-width="1" opacity="0.35"/>
+
+  <!-- Right panel: 5 Focus Schools (单行满3件 · 专精流派) -->
+  <text x="690" y="168" fill="#f3dfb6" font-family="'Noto Serif SC', 'Songti SC', serif" font-size="20" font-weight="700" letter-spacing="3">单行专精流派（同行装备 ≥ 3 件）</text>
+  <text x="690" y="191" fill="#8ea1a7" font-family="'PingFang SC', sans-serif" font-size="12">可替代「五气朝元」，同时保留所有相邻两行的相生共鸣</text>
+
+  <!-- Focus Card 1: Metal -->
+  <g transform="translate(690 212)">
+    <rect width="465" height="72" rx="8" fill="url(#cardGrad)" stroke="#f0d068" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="34" cy="36" r="20" fill="url(#orbMetal)"/>
+    <text x="34" y="43" text-anchor="middle" fill="#1d1404" font-family="'Noto Serif SC', serif" font-size="18" font-weight="700">金</text>
+    <text x="68" y="30" fill="#ffe896" font-family="'Noto Serif SC', serif" font-size="16" font-weight="700">百炼成锋</text>
+    <text x="150" y="30" fill="#9eb0b5" font-family="'PingFang SC', sans-serif" font-size="11">金行专精 · 铜钱剑 / 三清铃 / 法印 / 五帝钱</text>
+    <text x="68" y="54" fill="#d9e3e6" font-family="'PingFang SC', sans-serif" font-size="13">暴击率 +26%，飞剑与火符穿透数量额外 +4</text>
+  </g>
+
+  <!-- Focus Card 2: Wood -->
+  <g transform="translate(690 296)">
+    <rect width="465" height="72" rx="8" fill="url(#cardGrad)" stroke="#54d169" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="34" cy="36" r="20" fill="url(#orbWood)"/>
+    <text x="34" y="43" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', serif" font-size="18" font-weight="700">木</text>
+    <text x="68" y="30" fill="#9cf7ab" font-family="'Noto Serif SC', serif" font-size="16" font-weight="700">枯木逢春</text>
+    <text x="150" y="30" fill="#9eb0b5" font-family="'PingFang SC', sans-serif" font-size="11">木行专精 · 桃木剑 / 墨斗线 / 犀角灵香</text>
+    <text x="68" y="54" fill="#d9e3e6" font-family="'PingFang SC', sans-serif" font-size="13">每秒回复 1.6 气血，拾魂范围 +45%，伤害 +18%</text>
+  </g>
+
+  <!-- Focus Card 3: Fire -->
+  <g transform="translate(690 380)">
+    <rect width="465" height="72" rx="8" fill="url(#cardGrad)" stroke="#ff5c47" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="34" cy="36" r="20" fill="url(#orbFire)"/>
+    <text x="34" y="43" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', serif" font-size="18" font-weight="700">火</text>
+    <text x="68" y="30" fill="#ffb09f" font-family="'Noto Serif SC', serif" font-size="16" font-weight="700">星火燎原</text>
+    <text x="150" y="30" fill="#9eb0b5" font-family="'PingFang SC', sans-serif" font-size="11">火行专精 · 阳火符 / 糯米火坛 / 百年朱砂</text>
+    <text x="68" y="54" fill="#d9e3e6" font-family="'PingFang SC', sans-serif" font-size="13">附带每秒 45% 灼烧伤害，且阳火会在怪群间传染蔓延</text>
+  </g>
+
+  <!-- Focus Card 4: Water -->
+  <g transform="translate(690 464)">
+    <rect width="465" height="72" rx="8" fill="url(#cardGrad)" stroke="#4ab3ff" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="34" cy="36" r="20" fill="url(#orbWater)"/>
+    <text x="34" y="43" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', serif" font-size="18" font-weight="700">水</text>
+    <text x="68" y="30" fill="#a8deff" font-family="'Noto Serif SC', serif" font-size="16" font-weight="700">寒潭凝霜</text>
+    <text x="150" y="30" fill="#9eb0b5" font-family="'PingFang SC', sans-serif" font-size="11">水行专精 · 勾魂锁 / 神行草鞋 / 净水葫芦</text>
+    <text x="68" y="54" fill="#d9e3e6" font-family="'PingFang SC', sans-serif" font-size="13">法器出手冷却缩短 18%，命中敌人减速 46%</text>
+  </g>
+
+  <!-- Focus Card 5: Earth -->
+  <g transform="translate(690 548)">
+    <rect width="465" height="72" rx="8" fill="url(#cardGrad)" stroke="#d49b54" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="34" cy="36" r="20" fill="url(#orbEarth)"/>
+    <text x="34" y="43" text-anchor="middle" fill="#ffffff" font-family="'Noto Serif SC', serif" font-size="18" font-weight="700">土</text>
+    <text x="68" y="30" fill="#f7d59c" font-family="'Noto Serif SC', serif" font-size="16" font-weight="700">山岳镇形</text>
+    <text x="150" y="30" fill="#9eb0b5" font-family="'PingFang SC', sans-serif" font-size="11">土行专精 · 八卦镜 / 乾坤罗盘 / 辟邪古玉</text>
+    <text x="68" y="54" fill="#d9e3e6" font-family="'PingFang SC', sans-serif" font-size="13">护甲 +4，法器与阵法范围 +35%，伤害 +18%</text>
+  </g>
+</svg>
