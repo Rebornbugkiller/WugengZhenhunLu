@@ -222,9 +222,9 @@
 
 | 平台 | 安装文件 | 说明 |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon)** | [`五更镇魂录-Mac-arm64-1.1.3.zip`](https://github.com/Rebornbugkiller/WugengZhenhunLu/releases/download/v1.1.3/%E4%BA%94%E6%9B%B4%E9%95%87%E9%AD%82%E5%BD%95-Mac-arm64-1.1.3.zip) | 解压后直接打开 `五更镇魂录.app`；采用本地临时签名（未公证），如遇系统提示可在终端执行 `xattr -dr com.apple.quarantine 五更镇魂录.app` 后启动 |
-| **Windows (x64)** | [`五更镇魂录-Windows-x64-1.1.3.exe`](https://github.com/Rebornbugkiller/WugengZhenhunLu/releases/download/v1.1.3/%E4%BA%94%E6%9B%B4%E9%95%87%E9%AD%82%E5%BD%95-Windows-x64-1.1.3.exe) | 仅当前用户离线 NSIS 安装程序（未配置商业签名，遇 SmartScreen 点「仍要运行」即可） |
-| **文件校验清单** | [`SHA256SUMS`](https://github.com/Rebornbugkiller/WugengZhenhunLu/releases/download/v1.1.3/SHA256SUMS) | 双端安装包 SHA-256 校验值 |
+| **macOS (Apple Silicon)** | [`WugengZhenhunLu-v1.1.3-macOS-arm64.zip`](https://github.com/Rebornbugkiller/WugengZhenhunLu/releases/download/v1.1.3/WugengZhenhunLu-v1.1.3-macOS-arm64.zip) | 解压后直接打开 `五更镇魂录.app`；采用本地临时签名（未公证），如遇系统提示可在终端执行 `xattr -dr com.apple.quarantine 五更镇魂录.app` 后启动 |
+| **Windows (x64)** | [`WugengZhenhunLu-v1.1.3-Windows-x64.exe`](https://github.com/Rebornbugkiller/WugengZhenhunLu/releases/download/v1.1.3/WugengZhenhunLu-v1.1.3-Windows-x64.exe) | 仅当前用户离线 NSIS 安装程序（未配置商业签名，遇 SmartScreen 点「仍要运行」即可） |
+| **文件校验清单** | [`SHA256SUMS.txt`](https://github.com/Rebornbugkiller/WugengZhenhunLu/releases/download/v1.1.3/SHA256SUMS.txt) | 双端安装包与高清演示视频 SHA-256 校验值 |
 
 ### 2. 浏览器源码本地运行
 
